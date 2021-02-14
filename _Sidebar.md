@@ -1,1 +1,3 @@
-_Sidebar[page2](page2)
+> _Sidebar
+
+> > [page2](page2)
