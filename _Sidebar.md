@@ -1,1 +1,1 @@
-_Sidebar
+_Sidebar[page2](page2)
